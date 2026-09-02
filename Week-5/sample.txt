@@ -1,0 +1,4 @@
+Student Id    : 201
+Student Name  : Ramya
+Student CGPA  : 9.2
+Courses Opted : JAVA,HTML,CSS,JAVA SCRIPT
